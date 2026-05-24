@@ -1,0 +1,43 @@
+﻿
+> my-app@0.0.0 lint
+> eslint .
+
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\Lightbox.tsx
+  39:16  error  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\badge.tsx
+  46:17  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\button-group.tsx
+  82:3  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\button.tsx
+  62:18  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\form.tsx
+  159:3  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\navigation-menu.tsx
+  167:3  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\sidebar.tsx
+  611:26  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\sidebar.tsx:611:26
+  609 |   // Random width between 50 to 90%.
+  610 |   const width = React.useMemo(() => {
+> 611 |     return `${Math.floor(Math.random() * 40) + 50}%`
+      |                          ^^^^^^^^^^^^^ Cannot call impure function
+  612 |   }, [])
+  613 |
+  614 |   return (  react-hooks/purity
+  725:3   error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            react-refresh/only-export-components
+
+C:\Users\soham\Downloads\Kimi_Agent_CakeRoomτö╗σ╗è\app\src\components\ui\toggle.tsx
+  45:18  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+Γ£û 9 problems (9 errors, 0 warnings)
+

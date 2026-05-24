@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 355 60% 35%;
+    --foreground: 0 0% 100%;
+    --card: 355 50% 30%;
+    --card-foreground: 0 0% 100%;
+    --popover: 355 50% 30%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 355 60% 35%;
+    --secondary: 355 40% 25%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 355 40% 25%;
+    --muted-foreground: 0 0% 80%;
+    --accent: 355 40% 25%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 355 40% 25%;
+    --input: 355 40% 25%;
+    --ring: 0 0% 100%;
+    --radius: 0.625rem;
+    --sidebar-background: 355 60% 35%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 355 60% 35%;
+    --sidebar-accent: 355 40% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 355 40% 25%;
+    --sidebar-ring: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 355 60% 35%;
+    --foreground: 0 0% 100%;
+    --card: 355 50% 30%;
+    --card-foreground: 0 0% 100%;
+    --popover: 355 50% 30%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 355 60% 35%;
+    --secondary: 355 40% 25%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 355 40% 25%;
+    --muted-foreground: 0 0% 80%;
+    --accent: 355 40% 25%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 355 40% 25%;
+    --input: 355 40% 25%;
+    --ring: 0 0% 100%;
+    --sidebar-background: 355 60% 35%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 355 60% 35%;
+    --sidebar-accent: 355 40% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 355 40% 25%;
+    --sidebar-ring: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  input, textarea, select {
+    @apply text-gray-900;
+  }
+}

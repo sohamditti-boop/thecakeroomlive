@@ -1,0 +1,406 @@
+{
+  "cities": [
+    "barbil",
+    "bbsr"
+  ],
+  "weights": [
+    "bento",
+    "mini",
+    "half_kg",
+    "one_kg"
+  ],
+  "categories": {
+    "Everyday Classics": {
+      "Creamy Vanilla": {
+        "barbil": {
+          "bento": 220,
+          "mini": 280,
+          "half_kg": 370,
+          "one_kg": 750
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 300,
+          "half_kg": 450,
+          "one_kg": 900
+        }
+      },
+      "Yummy Chocolate": {
+        "barbil": {
+          "bento": 220,
+          "mini": 320,
+          "half_kg": 420,
+          "one_kg": 840
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Vanilla Choco Chips": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Caffeine Love": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Pineapple Punch": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "White Forest": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Black Forest": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Black Currant": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Tangy Orange": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Strawberry Temptation": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Crunchy Butterscotch": {
+        "barbil": {
+          "bento": 220,
+          "mini": 300,
+          "half_kg": 400,
+          "one_kg": 800
+        },
+        "bbsr": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        }
+      },
+      "Blueberry Madness": {
+        "barbil": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 450,
+          "one_kg": 900
+        },
+        "bbsr": {
+          "bento": 300,
+          "mini": 350,
+          "half_kg": 550,
+          "one_kg": 1100
+        }
+      }
+    },
+    "Must Try": {
+      "Red Velvet": {
+        "barbil": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 450,
+          "one_kg": 900
+        },
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Chocolaty Oreo": {
+        "barbil": {},
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Midnight Coffee": {
+        "barbil": {},
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Choco Coffee Mocha": {
+        "barbil": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        },
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Chocolate Choco Chips": {
+        "barbil": {},
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Choco Butterscotch": {
+        "barbil": {},
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      },
+      "Dark Forest": {
+        "barbil": {
+          "bento": 250,
+          "mini": 350,
+          "half_kg": 500,
+          "one_kg": 1000
+        },
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1000
+        }
+      },
+      "Rich Chocolate": {
+        "barbil": {},
+        "bbsr": {
+          "bento": 300,
+          "mini": 400,
+          "half_kg": 600,
+          "one_kg": 1200
+        }
+      }
+    },
+    "Speciality": {
+      "Meetha Paan": {
+        "barbil": {},
+        "bbsr": {
+          "mini": 450,
+          "half_kg": 650,
+          "one_kg": 1300
+        }
+      },
+      "Badam Pista": {
+        "barbil": {},
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 750,
+          "one_kg": 1500
+        }
+      },
+      "Rasmalai": {
+        "barbil": {},
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 750,
+          "one_kg": 1500
+        }
+      },
+      "Thandai": {
+        "barbil": {},
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 750,
+          "one_kg": 1500
+        }
+      },
+      "Triple Chocolate Cake": {
+        "barbil": {},
+        "bbsr": {
+          "half_kg": 750,
+          "one_kg": 1500
+        }
+      },
+      "Death By Chocolate": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "half_kg": 700,
+          "one_kg": 1400
+        }
+      },
+      "Nutty Chocolate": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "half_kg": 700,
+          "one_kg": 1400
+        }
+      },
+      "Belgian Chocolate": {
+        "barbil": {},
+        "bbsr": {
+          "half_kg": 800,
+          "one_kg": 1600
+        }
+      },
+      "Honey Almond Cake": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "half_kg": 700,
+          "one_kg": 1400
+        }
+      },
+      "Choco Nutella/Hazelnut": {
+        "barbil": {
+          "half_kg": 650,
+          "one_kg": 1300
+        },
+        "bbsr": {
+          "half_kg": 750,
+          "one_kg": 1500
+        }
+      },
+      "Baked Cheese Cake": {
+        "barbil": {
+          "half_kg": 650,
+          "one_kg": 1300
+        },
+        "bbsr": {
+          "half_kg": 700,
+          "one_kg": 1400
+        }
+      }
+    },
+    "Seasonal": {
+      "Fresh Mango": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 650,
+          "one_kg": 1300
+        }
+      },
+      "Fresh Litchi": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 650,
+          "one_kg": 1300
+        }
+      },
+      "Fresh Fruit Blast": {
+        "barbil": {
+          "half_kg": 600,
+          "one_kg": 1200
+        },
+        "bbsr": {
+          "mini": 500,
+          "half_kg": 650,
+          "one_kg": 1300
+        }
+      }
+    }
+  }
+}
